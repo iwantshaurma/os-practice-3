@@ -1,0 +1,6 @@
+{
+  "tcp_host": "0.0.0.0",
+  "tcp_port": 9001,
+  "udp_discovery_port": 50000,
+  "broadcast_interval": 5.0
+}
